@@ -1,0 +1,1 @@
+## Repositorio con las evidencias de los talleres de lógica de Arle Morales presentado por Luisa Fernanda Rojas Gonzáles Y Maria Camila Bonilla Moncayo
